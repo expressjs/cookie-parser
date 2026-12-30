@@ -102,27 +102,35 @@ jobs:
 
         - name: Node.js 12.x
           node-version: "12.22"
+          npm-i: mocha@9.2.2
 
         - name: Node.js 13.x
           node-version: "13.14"
+          npm-i: mocha@9.2.2
 
         - name: Node.js 14.x
           node-version: "14.19"
+          npm-i: mocha@10.8.2
 
         - name: Node.js 15.x
           node-version: "15.14"
+          npm-i: mocha@10.8.2
 
         - name: Node.js 16.x
           node-version: "16.14"
+          npm-i: mocha@10.8.2
 
         - name: Node.js 17.x
           node-version: "17.6"
+          npm-i: mocha@10.8.2
 
         - name: Node.js 18.x
           node-version: "18.14"
+          npm-i: mocha@10.8.2
 
         - name: Node.js 19.x
           node-version: "19.6"
+          npm-i: mocha@10.8.2
 
         - name: Node.js 20.x
           node-version: "20.12"
